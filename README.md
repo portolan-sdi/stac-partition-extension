@@ -140,3 +140,7 @@ Issues and pull requests are welcome. This extension is maintained by the [Porto
 ## License
 
 Apache-2.0
+
+<!-- ops-sync:begin — synced from portolan-sdi/portolan-ops. Edit there. -->
+[![CI by RunsOn](https://img.shields.io/badge/CI%20by-RunsOn-blue)](https://runs-on.com/)
+<!-- ops-sync:end -->
